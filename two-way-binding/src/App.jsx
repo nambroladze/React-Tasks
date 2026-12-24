@@ -20,7 +20,7 @@ function App() {
         </p>
       </section>
       <section id="draft">
-        <h2>Your feedback</h2>
+        <h2>You 🫵</h2>
         <Review />
       </section>
     </>
